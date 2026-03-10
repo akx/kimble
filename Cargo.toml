@@ -1,0 +1,15 @@
+[package]
+name = "kimble"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+crossterm = { version = "0.29.0", features = ["event-stream"] }
+getrandom = "0.4.2"
+rand = "0.10.0"
+ratatui = "0.30.0"
+
+[profile.release]
+debug = true
+lto = true
+codegen-units = 1
